@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+}
+
+
+.container {
+    width: 380px;
+    margin: 80px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* Title */
+.logo {
+    font-size: 30px;
+    color: #e91e63;
+    font-weight: 600;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #888;
+    margin-bottom: 20px;
+}
+
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #f8bbd0;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: #e91e63;
+    outline: none;
+    box-shadow: 0 0 6px rgba(233, 30, 99, 0.4);
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #e91e63, #ff4081);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(233, 30, 99, 0.4);
+}
+
+/* Title */
+.title {
+    text-align: center;
+    color: #ffffff;
+    margin: 20px;
+}
+
+/* Event Card */
+.event {
+    background: #ffffff;
+    padding: 20px;
+    margin: 15px auto;
+    width: 500px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    border-left: 6px solid #e91e63;
+    transition: 0.3s;
+}
+
+.event:hover {
+    transform: translateY(-5px);
+}
+
+/* Event Text */
+.event h3 {
+    color: #e91e63;
+    margin-bottom: 8px;
+}
+
+.event p {
+    color: #555;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.no-data {
+    text-align: center;
+    color: #ffffff;
+    font-size: 18px;
+}
